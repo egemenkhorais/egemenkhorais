@@ -4,9 +4,10 @@
 
 **Computer Engineering Senior @ Marmara University | Production AI, Real-Time Pipelines & Security Engineering**
 
-[![Email](https://img.shields.io/badge/Email-egemen.keles10%40e--uvt.ro-181717?style=flat-square&logo=gmail&logoColor=white)](mailto:egemen.keles10@e-uvt.ro)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR-LINKEDIN-HANDLE)
+[![Email](https://img.shields.io/badge/Email-egemen.keles10%40e--uvt.ro-181717?style=flat-square&logo=gmail&logoColor=white)](mailto:egemenkoray05@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/egemenkeles05)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Live_Site-24292F?style=flat-square&logo=githubpages&logoColor=white)](https://egemenkhorais.github.io)
+[![Hugging Face](https://img.shields.io/badge/Hugging_Face-Profile-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/https://huggingface.co/khoraiss)
 
 </div>
 
@@ -14,7 +15,7 @@
 
 ### About
 
-Computer Engineering senior at **Marmara University** (Erasmus+ exchange alum at **West University of Timișoara**) and former **Technological Infrastructure & Security Intern at Aygaz**.
+Computer Engineering senior at **Marmara University** (Erasmus+ exchange alum at **West University of Timișoara**) and current **Technological Infrastructure & Security Intern at Aygaz**.
 
 I build **real-time AI/CV pipelines**, **automated SOC & network intrusion detection systems**, and **low-level networking tools**. I treat AI as a scaffolding accelerator, not a black box—every architecture decision is verified manually and every line is audited before it ships.
 
@@ -27,8 +28,8 @@ I build **real-time AI/CV pipelines**, **automated SOC & network intrusion detec
 
 | Project | Stack | Focus |
 | :--- | :--- | :--- |
-| **[MorpheusAct (`mitre_mapper`)](https://github.com/egemenkhorais)** | `Python` `XGBoost` `PyShark` `Ollama` `FastAPI` | Unified live SOC & network intrusion detection pipeline combining flow classification, HTTP payload TF-IDF, behavioral correlation, local LLM validation, and real-time MITRE ATT&CK mapping via SSE. |
-| **[UDP Real-Time Object Tracking & DL Concealment](https://github.com/egemenkhorais)** | `Python` `PyTorch` `YOLOv8` `ByteTrack` `UDP` | Senior graduation thesis: custom UDP socket pipeline with Bernoulli & Gilbert-Elliott packet-loss simulation, VisDrone UAV object tracking, and deep learning-based lost block concealment. |
+| **[MorpheusAct (`mitre_mapper`)](https://github.com/egemenkhorais/mitre_mapper)** | `Python` `XGBoost` `PyShark` `Ollama` `FastAPI` | Unified live SOC & network intrusion detection pipeline combining flow classification, HTTP payload TF-IDF, behavioral correlation, local LLM validation, and real-time MITRE ATT&CK mapping via SSE. |
+| **[UDP Real-Time Object Tracking & DL Concealment](https://github.com/egemenkhorais/udp-object-realtime)** | `Python` `PyTorch` `YOLOv8` `ByteTrack` `UDP` | Senior graduation thesis: custom UDP socket pipeline with Bernoulli & Gilbert-Elliott packet-loss simulation, VisDrone UAV object tracking, and deep learning-based lost block concealment. |
 | **[Connectage](https://github.com/egemenkhorais/CompanyManagementSystem)** | `React` `Node.js` `Express` `PostgreSQL` | Full-stack Software Company Management System featuring RBAC, room scheduling, AI-assisted CV review, and automated daily Supabase `pg_dump` backups via GitHub Actions. |
 | **[Rota-la](https://github.com/egemenkhorais/MetroYonetim)** | `Java` | Desktop application computing optimal metro routes using Dijkstra's and other graph algorithms. |
 
