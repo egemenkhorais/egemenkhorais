@@ -4,7 +4,7 @@
 
 **Computer Engineering Senior @ Marmara University | Production AI, Real-Time Pipelines & Security Engineering**
 
-[![Email](https://img.shields.io/badge/Email-egemen.keles10%40e--uvt.ro-181717?style=flat-square&logo=gmail&logoColor=white)](mailto:egemenkoray05@gmail.com)
+[![Email](https://img.shields.io/badge/Email-egemenkoray05%40gmail.com-181717?style=flat-square&logo=gmail&logoColor=white)](mailto:egemenkoray05@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/egemenkeles05)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Live_Site-24292F?style=flat-square&logo=githubpages&logoColor=white)](https://egemenkhorais.github.io)
 [![Hugging Face](https://img.shields.io/badge/Hugging_Face-Profile-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/https://huggingface.co/khoraiss)
